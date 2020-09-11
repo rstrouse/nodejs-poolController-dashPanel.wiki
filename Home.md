@@ -7,7 +7,7 @@ Editing Test...
 ​
 # (1) #At the next command prompt, type or copy/paste (and add an h to the ttps) ttps://github.com/tagyoureit/nodejs-poolController #Tap the Enter/Return key. This command will create the /home/nodejs-poolController directory and will also download the poolController package within that directory.​
 ​
-## (2) #At the next command prompt, type or copy/paste (and add am h to the ttps) ttps://github.com/rstrouse/nodejs-poolController-dashPanel #Tap the Enter/Return key. This command will create the /home/nodejs-poolController-dashPanel directory and will also download the dashPanel package within that directory.​
+## (2) #At the next command prompt, type or copy/paste (and add am h to the ttps) https://github.com/rstrouse/nodejs-poolController-dashPanel #Tap the Enter/Return key. This command will create the /home/nodejs-poolController-dashPanel directory and will also download the dashPanel package within that directory.​
 ​
 ### (3) #At the next command prompt, Type dir #Tap the Enter/Return key. This command will list all directories within the home directory so that you can confirm the above two directory creations.​
 
