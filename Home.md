@@ -18,5 +18,6 @@ More to follow soon....
 > TEST
 
 This is a test of uploading image
-![](file:///Volumes/Mac%20Data%201/ronald/Pictures/Swimming%20Pool/Raspberry%20Pi/2020-09-08_14-06-17.jpg)
+![2020-09-08_14-06-17](https://user-images.githubusercontent.com/52094163/92974922-1b369b00-f43c-11ea-9af6-bd5a8b752348.jpg)
+
 ​
