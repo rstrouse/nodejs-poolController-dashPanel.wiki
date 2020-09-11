@@ -1,7 +1,7 @@
 ======Welcome to the nodejs-poolController-dashPanel wiki!
 More to follow soon....
 
-Editing Test...
+**Editing Test...**
 
 *Note*: “git clone” is a git command which creates a clone/copy of an existing repository into a new directory. It is also used to create remote-tracking branches for each branch in the cloned repository. It is the most common command which allows users to obtain a development copy of an existing central repository.​
 ​
@@ -16,4 +16,6 @@ Editing Test...
 1. (2) # At the next command prompt, type or copy/paste npm i # Tap the Enter/Return key. This command will install the poolController package.​
 
 > TEST
+
+
 ​
