@@ -154,59 +154,60 @@ There are several steps in order for the new user to reach the “end-state”, 
 
 In the steps found in this section and subsequent steps, you will utilize the command-line interface (CLI) or LXTerminal found on the Application Launch Bar at the top of the Raspbian Desktop.​
 
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Note**: All of the following Linux commands are case sensitive. Any extra or deleted characters will not work. Also, within the command line-interface or terminal window, the mouse does not always work the same as you might be used to when using GUI interfaces. You may find that using the arrow keys to navigate around the CLI, will work if you need to scroll for some reason.​
+> **Note**: All of the following Linux commands are case sensitive. Any extra or deleted characters will not work. Also, within the command line-interface or terminal window, the mouse does not always work the same as you might be used to when using GUI interfaces. You may find that using the arrow keys to navigate around the CLI, will work if you need to scroll for some reason.​
 
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Note**: You can merely copy/paste the necessary commands within the RPi CLI/LXT. You can do this if you are already controlling your RPi via a desktop remote software application or you can open the Chromium browser on the RPi desktop, navigate to this thread on TFP and open a CLI/LXT window there instead. You may find this method more user friendly. When copying, don’t pick up any extra spaces or characters. Just the commands indicated in bolded/Italic font should be copy/pasted within the command-line.​
+> **Note**: You can merely copy/paste the necessary commands within the RPi CLI/LXT. You can do this if you are already controlling your RPi via a desktop remote software application or you can open the Chromium browser on the RPi desktop, navigate to this thread on TFP and open a CLI/LXT window there instead. You may find this method more user friendly. When copying, don’t pick up any extra spaces or characters. Just the commands indicated in bolded/Italic font should be copy/pasted within the command-line.​
 
-(A) Open a CLI / LXT window.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) Open a CLI / LXT window.​
 
 2020-09-08_16-01-19.jpg
 
-(2) # At the command prompt, type or copy/paste: sudo apt update #Tap the Enter/Return key. This command will update the RPi operating system (OS).​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**b**) # At the command prompt, type or copy/paste: sudo apt update #Tap the Enter/Return key. This command will update the RPi operating system (OS).​
 
-(3) # At the next command prompt, type or copy/paste: sudo apt upgrade #Tap the Enter/Return key. This command will upgrade the RPi firmware.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**c**) # At the next command prompt, type or copy/paste: sudo apt upgrade #Tap the Enter/Return key. This command will upgrade the RPi firmware.​
 
-(4) # At the next command prompt, type or copy/paste: sudo apt install build-essential #Tap the Enter/Return key. This command will install essential packages.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**d**) # At the next command prompt, type or copy/paste: sudo apt install build-essential #Tap the Enter/Return key. This command will install essential packages.​
 
 Note: When steps (1) through (4) above have been completed, the CLI window should resemble the screen capture below.​
 2020-09-08_16-57-35.jpg
 
-(5) # At the next command prompt, type or copy/paste: bash <(curl -sLhttps://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered #Tap the Enter/Return key.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**e**) # At the next command prompt, type or copy/paste: bash <(curl -sLhttps://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered #Tap the Enter/Return key.​
 
-NOTE: Answer yes ( y ) – Enter/Return key), to all of the questions.​
+**> NOTE**: Answer yes ( y ) – Enter/Return key), to all of the questions.​
 
-Note: This script will remove versions of Node.js prior to version 7.x, and Node-RED and if necessary replace them with Node.js 12.x LTS (erbium) and the latest Node-RED from Npm. It also moves any Node-RED nodes that are globally installed into your user ~/.node-red/node_modules directory, and adds them to your package.json, so that you can manage them with the palette manager. In addition, it also tries to run 'npm rebuild' to refresh any extra nodes you have installed that may have a native binary component.​
+> * Note: This script will remove versions of Node.js prior to version 7.x, and Node-RED and if necessary replace them with Node.js 12.x LTS (erbium) and the latest Node-RED from Npm. It also moves any Node-RED nodes that are globally installed into your user ~/.node-red/node_modules directory, and adds them to your package.json, so that you can manage them with the palette manager. In addition, it also tries to run 'npm rebuild' to refresh any extra nodes you have installed that may have a native binary component.​
 
 Note: In plain language, this script will essentially remove old versions of Node-Red and Node.js and re-install the correct versions. Node-RED is explained in further detail in section 10. B. below.​
 
-Note: When step (5) above is complete, the CLI window should resemble the screen capture below.​
+**> Note**: When step (5) above is complete, the CLI window should resemble the screen capture below.​
+
 2020-09-08_17-06-34.jpg
 
-D. Perform two (2) “git clone” command procedures from within the home directory for the nodejs-poolController and the nodejs-poolController-dashPanel packages​
+**4. Perform two (2) “git clone” command procedures from within the home directory for the nodejs-poolController and the nodejs-poolController-dashPanel packages​**
 
-Note: “git clone” is a git command which creates a clone/copy of an existing repository into a new directory. It is also used to create remote-tracking branches for each branch in the cloned repository. It is the most common command which allows users to obtain a development copy of an existing central repository.​
+>  **Note**: “git clone” is a git command which creates a clone/copy of an existing repository into a new directory. It is also used to create remote-tracking branches for each branch in the cloned repository. It is the most common command which allows users to obtain a development copy of an existing central repository.​
 
-(1) #At the next command prompt, type or copy/paste: https://github.com/tagyoureit/nodejs-poolController #Tap the Enter/Return key. This command will create the /home/nodejs-poolController directory and will also download the poolController package within that directory.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) #At the next command prompt, type or copy/paste: https://github.com/tagyoureit/nodejs-poolController #Tap the Enter/Return key. This command will create the /home/nodejs-poolController directory and will also download the poolController package within that directory.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**b**) #At the next command prompt, type or copy/paste: https://github.com/rstrouse/nodejs-poolController-dashPanel #Tap the Enter/Return key. This command will create the /home/nodejs-poolController-dashPanel directory and will also download the dashPanel package within that directory.​
 
-(2) #At the next command prompt, type or copy/paste: https://github.com/rstrouse/nodejs-poolController-dashPanel #Tap the Enter/Return key. This command will create the /home/nodejs-poolController-dashPanel directory and will also download the dashPanel package within that directory.​
-
-(3) #At the next command prompt, Type: dir #Tap the Enter/Return key. This command will list all directories within the home directory so that you can confirm the above two directory creations.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**c**) #At the next command prompt, Type: dir #Tap the Enter/Return key. This command will list all directories within the home directory so that you can confirm the above two directory creations.​
 
 Note: When steps (1) through (3) above have been completed, the CLI window should resemble the screen capture below.​
 2020-09-08_17-20-45.jpg
 
-E. Perform Package Installation and Start Commands - First in the (nodejs-poolController) sub-directory and then in the (nodejs-poolController-dashPanel) sub-directory, according to the steps listed below.​
+**5. Perform Package Installation and Start Commands - First in the (nodejs-poolController) sub-directory and then in the (nodejs-poolController-dashPanel) sub-directory, according to the steps listed below.​**
 
-(1) # At the command prompt, type or copy/paste: cd nodejs-poolController # Tap the Enter/Return key. This is a “change directory” command and you will now be in the nodejs-poolController sub-directory.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) # At the command prompt, type or copy/paste: cd nodejs-poolController # Tap the Enter/Return key. This is a “change directory” command and you will now be in the nodejs-poolController sub-directory.​
 
-(2) # At the next command prompt, type or copy/paste: npm i # Tap the Enter/Return key. This command will install the poolController package.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**b**) # At the next command prompt, type or copy/paste: npm i # Tap the Enter/Return key. This command will install the poolController package.​
 
-Note: When steps (1) through (2) above have been completed, the CLI window should resemble the screen capture below.​
+Note: When steps (a) through (b) above have been completed, the CLI window should resemble the screen capture below.​
+
 2020-09-08_17-25-18.jpg
 
 Stop Sign.jpeg
 
-NOTE: The USB to RS485 adapter MUST be connected correctly to the IntelliCenter or *Touch RS485 bus (com port) and then installed in one of the RPi USB ports, prior to the execution of the next command if it is not already installed. Otherwise the nodejs-poolController package will continue to error in a loop, as it continues to search for the IntelliCenter or *Touch system.​
+> **NOTE**: The USB to RS485 adapter MUST be connected correctly to the IntelliCenter or *Touch RS485 bus (com port) and then installed in one of the RPi USB ports, prior to the execution of the next command if it is not already installed. Otherwise the nodejs-poolController package will continue to error in a loop, as it continues to search for the IntelliCenter or *Touch system.​
 
 See Section 6. D.) above, for USB to RS485 adapter connection/pin-out guidance.​
 
