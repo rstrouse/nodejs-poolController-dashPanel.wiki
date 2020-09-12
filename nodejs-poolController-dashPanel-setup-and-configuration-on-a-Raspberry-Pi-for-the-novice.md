@@ -1,4 +1,3 @@
-
 # Raspberry Pi Setup and Configuration
 
 There are several steps in order for the new user to reach the “end-state”, where the node.js-poolController/dashPanel is installed and operational on the Raspberry Pi. The steps are summarized below and explained in further detail within each step below the summarization.
@@ -73,6 +72,7 @@ There are several steps in order for the new user to reach the “end-state”, 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**3**) Drag and drop the Raspberry Pi Imager.app to your applications folder.​
 
 2020-09-06_13-13-38.jpg
+
 ​&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**4**) Open launchpad and locate and open the Raspberry Pi Imager app.​
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**5**) Click on the “CHOOSE OS” button and select the Raspberry Pi OS (32-bit) option in the pull-down menu.​
@@ -86,6 +86,7 @@ Note: Your Mac may ask you to enter your password to confirm that the Raspberry 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**8**) Your microSD Card will then be formatted/imaged with the Raspberry Pi OS (32-BIT).​
 ​
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Note**: This process can take anywhere between 2 to 5 minutes depending on the speed and power of your Mac and your internet speed.​
+
 2020-09-08_16-25-23.jpg
 ​
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**9**) Upon successful completion of this process, you should then receive a “Write Successful” pop-up window. Click the​ CONTINUE button and remove the microSD Card from your microSD Card reader and keep handy, as you will require it in step 7. B. below.​
@@ -102,18 +103,18 @@ Note: Your Mac may ask you to enter your password to confirm that the Raspberry 
 ​
 2020-09-08_15-39-58.jpg
 ​
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) Connect a wired or wireless (USB) keyboard and mouse in any of the USB ports.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**b**) Connect a wired or wireless (USB) keyboard and mouse in any of the USB ports.​
 ​
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**b**) Connect a monitor to one of the micro HDMI ports.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**c**) Connect a monitor to one of the micro HDMI ports.​
 ​
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**c**) Connect a network cable into the RPi ethernet port. This cable should be connected to your local area network (LAN) via a network hub, switch or router.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**d**) Connect a network cable into the RPi ethernet port. This cable should be connected to your local area network (LAN) via a network hub, switch or router.​
 Note: This step will not be necessary if Wi-Fi is your preferred method of connecting your RPi to your LAN.​
 ​
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**d**) Connect a suitable power supply (5v, 3A) to the USB Type-C power port.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**e**) Connect a suitable power supply (5v, 3A) to the USB Type-C power port.​
 ​
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**e**) Lastly, plug the power supply into a suitable electrical receptacle and switch on the power supply power button or switch (if applicable).​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**f**) Lastly, plug the power supply into a suitable electrical receptacle and switch on the power supply power button or switch (if applicable).​
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**f**) You will initially see a red power light next to the USB Type-C power port and a green activity light next to the red light. All good signs. The boot up process should take about 30 seconds to a minute. You should then see the Raspbian Desktop/Welcome Screen upon bootup.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**g**) You will initially see a red power light next to the USB Type-C power port and a green activity light next to the red light. All good signs. The boot up process should take about 30 seconds to a minute. You should then see the Raspbian Desktop/Welcome Screen upon bootup.​
 ​
 2020-09-08_16-48-56.jpg
 
@@ -133,29 +134,14 @@ Once you complete the setup options, you will then receive a “Setup Complete w
 Once the RPi has restarted, you may want to take some time to explore some of the software and configuration menus in the Raspbian GUI interface for familiarization purposes.​
 ​
 Note: If you plan on using RealVNC to remote desktop to your RPi, this is a good time to navigate to the applications menu > preferences > Raspberry Pi Configuration > Interfaces menu and click the VNC “Enable” radio button and click the “OK” button.​
- 
-Last edited: Today at 4:45 AM
-20,500G 18'x36' Cantilevered Play/Lap Pool & 6' dia detached Spa. Carribean Blue Baja Mini Pebble® Salt/Borate/Soft H2O. Pentair IntelliCenter i10PS Automation w/RaspberryPi 4 & njs-PoolControl DashPanel UI, IntelliFlo VSF, IntelliChlor IC-60, IntellipH, IntelliValves (6), Triton II TR-100C Filter, MiniMax 100 Spa Heater, Jandy MAX HP Spa Jet Pump, J&J Color Splash XG 120v LEDs, Hayward AquaNaut 400 Suction-Side Cleaner, SP Auto-Fill Leveler, ProVu H2O Meter, TF-100/K1766/Speedstir
-Quote Reply
-Report Edit
-MyAZPool
-MyAZPool
-Gold Supporter
 
-    Jul 3, 2018
 
-    1,503
 
-    Arizona 
-
-Thursday at 12:26 AM
-
-    Add bookmark
-    #4
 
 C. Update the RPi Operating System (OS) / Upgrade the RPi Firmware / Install Essential Packages​
 ​
 2020-09-08_15-56-14.jpg
+
 In the steps found in this section and subsequent steps, you will utilize the command-line interface (CLI) or LXTerminal found on the Application Launch Bar at the top of the Raspbian Desktop.​
 ​
 Note: All of the following Linux commands are case sensitive. Any extra or deleted characters will not work. Also, within the command line-interface or terminal window, the mouse does not always work the same as you might be used to when using GUI interfaces. You may find that using the arrow keys to navigate around the CLI, will work if you need to scroll for some reason.​
@@ -163,7 +149,9 @@ Note: All of the following Linux commands are case sensitive. Any extra or delet
 Note: You can merely copy/paste the necessary commands within the RPi CLI/LXT. You can do this if you are already controlling your RPi via a desktop remote software application or you can open the Chromium browser on the RPi desktop, navigate to this thread on TFP and open a CLI/LXT window there instead. You may find this method more user friendly. When copying, don’t pick up any extra spaces or characters. Just the commands indicated in bolded/Italic font should be copy/pasted within the command-line.​
 ​
 (1) Open a CLI / LXT window.​
+
 2020-09-08_16-01-19.jpg
+
 (2) # At the command prompt, type or copy/paste: sudo apt update #Tap the Enter/Return key. This command will update the RPi operating system (OS).​
 ​
 (3) # At the next command prompt, type or copy/paste: sudo apt upgrade #Tap the Enter/Return key. This command will upgrade the RPi firmware.​
@@ -234,24 +222,7 @@ Note: The user will not be required to perform the start& procedures noted in st
 Note: When steps (4) through (6) above have been completed, the CLI window should resemble the screen capture below.​
 2020-09-08_18-02-54.jpg
  
-Last edited: Yesterday at 1:02 PM
-20,500G 18'x36' Cantilevered Play/Lap Pool & 6' dia detached Spa. Carribean Blue Baja Mini Pebble® Salt/Borate/Soft H2O. Pentair IntelliCenter i10PS Automation w/RaspberryPi 4 & njs-PoolControl DashPanel UI, IntelliFlo VSF, IntelliChlor IC-60, IntellipH, IntelliValves (6), Triton II TR-100C Filter, MiniMax 100 Spa Heater, Jandy MAX HP Spa Jet Pump, J&J Color Splash XG 120v LEDs, Hayward AquaNaut 400 Suction-Side Cleaner, SP Auto-Fill Leveler, ProVu H2O Meter, TF-100/K1766/Speedstir
-Quote Reply
-Report Edit
-MyAZPool
-MyAZPool
-Gold Supporter
 
-    Jul 3, 2018
-
-    1,503
-
-    Arizona 
-
-Thursday at 12:27 AM
-
-    Add bookmark
-    #5
 
 F. Test the nodejs-poolController-dashPanel Client (Pool Control Dashboard)​
 ​
@@ -266,11 +237,17 @@ Note: The IP address needed here is the ip address for your Raspberry pi. If you
 Note: If you see the Pool Control Dashboard but it says "UNKNOWN MODEL” where it should say IntelliCenter i****, then perform the following steps:​
 ​
 Reboot the RPi (Menu > Logout > Reboot).​
+
 Open a CLI or LXT window and type or copy/paste the following commands:​
+
 cd nodejs-poolController​
+
 npm start&​
+
 cd ../nodejs-poolController-dashPanel​
+
 npm start&​
+
 Perform step F. (1) a second time. You should now be good to go.​
 ​
 (3) Now you may do the same on a browser window on your desktop/laptop. However, if you don’t see your Pool Control DashPanel correctly on a browser window on your laptop/desktop or any mobile device, try changing the IP address in the dashPanel.​
@@ -288,20 +265,32 @@ Although, once everything is configured correctly, you really shouldn’t need t
 There are a couple of methods to perform this task but the following certainly seems to be the most user-friendly. Credit: @cmc0619​
 ​
 (1) Open a command-line interface (CLI) window.​
+
 (2) # Type or copy/paste: sudo nano /etc/rc.local #Tap the Enter/Return key. This command will open a GNU text editor on the RPi desktop.​
+
 (3) # Arrow down to between the “exit 0” and the “fi”, Type or copy/paste the following script within the GNU text editing field, between the “exit 0” and the “fi”:​
+
 cd ~pi/nodejs-poolController​
+
 npm start&​
+
 cd ~pi/nodejs-poolController-dashPanel​
+
 npm start&​
 ​
 Note: When steps (1) through (3) above have been completed, the CLI window should resemble the screen capture below.​
 2020-09-08_19-05-19.jpg
+
 (4) Then tap CNTL X to exit.​
+
 (5) Answer Yes by tapping the Y key.​
+
 (6) At the “File Name to Write: /etc/rc.local” prompt, tap the Enter/Return key.​
+
 (7) The GNU text editing window will close and you will be returned back to the Linux command prompt.​
+
 (8) Lastly, on your Raspian desktop (GUI), navigate to your applications menu (RPi icon, top left corner) > Logout > Reboot.​
+
 (9) Once your Raspberry Pi completely reboots, open a browser window anywhere (RPi, Desktop/Laptop, Mobile app) and enter: http://<ip address>:5150 #Your Pool Control Dashboard should open up.​
 ​
 It should be noted that the Pool Control Dashboard has been tested for compatibility on the following browsers: Mozilla Firefox, Google Chrome, Apple Safari and Microsoft Edge. The URL of your Pool Control Dashboard can be bookmarked in any of your favorite browsers. Then you can easily open up your Pool Control Dashboard with a simple click.​
