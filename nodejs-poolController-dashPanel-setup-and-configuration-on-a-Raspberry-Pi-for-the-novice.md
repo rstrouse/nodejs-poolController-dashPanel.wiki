@@ -42,65 +42,81 @@ There are several steps in order for the new user to reach the “end-state”, 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* If using a **Windows computer**, click on the: **Raspberry Pi Imager for Windows link**.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**1**) Save imager.exe file.​
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**2**)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**1**)(b) Navigate to your downloads folder and double click on the imager.exe file to open. Click the “INSTALL” button.​
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**3**) It will install the file. When complete, Click “Finish” button.​
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**4**) The app will open. Click on the “CHOOSE OS” button and select the Raspberry Pi OS (32-bit) option in the pull-down menu.​
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**5**) Click on the “CHOOSE SD CARD” and find the applicable Card Reader Media (the microSD Card) and click on it.​
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**6**) Click on the “WRITE” button and confirm you want to continue.​
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**7**) Your microSD Card will then be formatted/imaged with the Raspberry Pi OS (32-BIT).​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**1**) Save imager.exe file.​
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**2**) Navigate to your downloads folder and double click on the imager.exe file to open. Click the “INSTALL” button.​ 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**3**) It will install the file. When complete, Click “Finish” button.​
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**4**) The app will open. Click on the “CHOOSE OS” button and select the Raspberry Pi OS (32-bit) option in the pull-down menu.​
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**5**) Click on the “CHOOSE SD CARD” and find the applicable Card Reader Media (the microSD Card) and click on it.​
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**6**) Click on the “WRITE” button and confirm you want to continue.​
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**7**) Your microSD Card will then be formatted/imaged with the Raspberry Pi OS (32-BIT).​
 ​
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Note**: This process can take anywhere between 5 to 15 minutes depending on the speed and power of your computer and your internet speed.​
-​
-Upon successful completion of this process, you should then receive a “Write Successful” pop-up window. Click the CONTINUE button and remove the microSD Card from your microSD Card reader and keep handy, as you will require it in step 7. B. below.​
-​
-(i) Close the Raspberry Pi window.​
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Note**: This process can take anywhere between 5 to 15 minutes depending on the speed and power of your computer and your internet speed.​
 ​
 
-    If using a Mac, click on the: Raspberry Pi Imager for macOS link.
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Upon successful completion of this process, you should then receive a “Write Successful” pop-up window. Click the CONTINUE button and remove the microSD Card from your microSD Card reader and keep handy, as you will require it in step 7. B. below.​
+​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**8**) Close the Raspberry Pi window.​
+​
 
-(a) Save the imager.dmg file in the downloads folder.​
-(b) Open the downloads folder and double-click the imager.dmg file.​
-(c) Drag and drop the Raspberry Pi Imager.app to your applications folder.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*If using a **Mac**, click on the: **Raspberry Pi Imager for macOS link**.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**1**) Save the imager.dmg file in the downloads folder.​
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**2**) Open the downloads folder and double-click the imager.dmg file.​
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**3**) Drag and drop the Raspberry Pi Imager.app to your applications folder.​
+
 2020-09-06_13-13-38.jpg
-​
-(d) Open launchpad and locate and open the Raspberry Pi Imager app.​
-(e) Click on the “CHOOSE OS” button and select the Raspberry Pi OS (32-bit) option in the pull-down menu.​
-(f) Click on the “CHOOSE SD CARD” and find the applicable Card Reader Media (the microSD Card).​
-(g) Click on the “WRITE” button and confirm you want to continue.​
+​&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**4**) Open launchpad and locate and open the Raspberry Pi Imager app.​
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**5**) Click on the “CHOOSE OS” button and select the Raspberry Pi OS (32-bit) option in the pull-down menu.​
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**6**) Click on the “CHOOSE SD CARD” and find the applicable Card Reader Media (the microSD Card).​
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**7**) Click on the “WRITE” button and confirm you want to continue.​
+
 Note: Your Mac may ask you to enter your password to confirm that the Raspberry Pi Imager can make changes.​
 ​
-(h) Your microSD Card will then be formatted/imaged with the Raspberry Pi OS (32-BIT).​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**8**) Your microSD Card will then be formatted/imaged with the Raspberry Pi OS (32-BIT).​
 ​
-Note: This process can take anywhere between 2 to 5 minutes depending on the speed and power of your Mac and your internet speed.​
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Note**: This process can take anywhere between 2 to 5 minutes depending on the speed and power of your Mac and your internet speed.​
 2020-09-08_16-25-23.jpg
 ​
-(i) Upon successful completion of this process, you should then receive a “Write Successful” pop-up window. Click the​
-CONTINUE button and remove the microSD Card from your microSD Card reader and keep handy, as you will require it in step 7. B. below.​
-(j) Close the Raspberry Pi imager window or quit the Raspberry Pi Imager app.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**9**) Upon successful completion of this process, you should then receive a “Write Successful” pop-up window. Click the​ CONTINUE button and remove the microSD Card from your microSD Card reader and keep handy, as you will require it in step 7. B. below.​
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**10**) Close the Raspberry Pi imager window or quit the Raspberry Pi Imager app.​
 ​
-B. Raspberry Pi Initial Setup and Start-up​
+
+**2**. Raspberry Pi Initial Setup and Start-up​
 ​
 2020-09-08_15-34-22.jpg
-(1) Install the microSD card in the Raspberry Pi computer - Turn the RPi over face down and carefully slide the card into the microSD slot with the label facing you and the card contacts facing down as shown in the illustration.​
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) Install the microSD card in the Raspberry Pi computer - Turn the RPi over face down and carefully slide the card into the microSD slot with the label facing you and the card contacts facing down as shown in the illustration.​
 ​
 ​
 2020-09-08_15-39-58.jpg
 ​
-(2) Connect a wired or wireless (USB) keyboard and mouse in any of the USB ports.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) Connect a wired or wireless (USB) keyboard and mouse in any of the USB ports.​
 ​
-(3) Connect a monitor to one of the micro HDMI ports.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**b**) Connect a monitor to one of the micro HDMI ports.​
 ​
-(4) Connect a network cable into the RPi ethernet port. This cable should be connected to your local area network (LAN) via a network hub, switch or router.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**c**) Connect a network cable into the RPi ethernet port. This cable should be connected to your local area network (LAN) via a network hub, switch or router.​
 Note: This step will not be necessary if Wi-Fi is your preferred method of connecting your RPi to your LAN.​
 ​
-(5) Connect a suitable power supply (5v, 3A) to the USB Type-C power port.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**d**) Connect a suitable power supply (5v, 3A) to the USB Type-C power port.​
 ​
-(6) Lastly, plug the power supply into a suitable electrical receptacle and switch on the power supply power button or switch (if applicable).​
-​
-(7) You will initially see a red power light next to the USB Type-C power port and a green activity light next to the red light. All good signs. The boot up process should take about 30 seconds to a minute. You should then see the Raspbian Desktop/Welcome Screen upon bootup.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**e**) Lastly, plug the power supply into a suitable electrical receptacle and switch on the power supply power button or switch (if applicable).​
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**f**) You will initially see a red power light next to the USB Type-C power port and a green activity light next to the red light. All good signs. The boot up process should take about 30 seconds to a minute. You should then see the Raspbian Desktop/Welcome Screen upon bootup.​
 ​
 2020-09-08_16-48-56.jpg
+
 It is recommended that you click through and complete the wizard in order to realize the options available (some of which are important).​
 ​
 If you change the default username / password, don’t forget to note it somewhere as you will need it later.​
@@ -109,6 +125,7 @@ You may skip the wireless network /Wi-Fi Setup screen if you are not using Wi-Fi
 ​
 ​
 2020-09-08_16-52-32.jpg
+
 Update the software. This will take approximately 1 minute to complete.​
 ​
 Once you complete the setup options, you will then receive a “Setup Complete window” and restart query. Click the “Restart” button to save the wizard settings.​
