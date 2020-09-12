@@ -25,20 +25,17 @@ There are several steps in order for the new user to reach the “end-state”, 
 
 ## Detailed instructions.
 
-A. Format the microSD Card and Download/Install Raspberry Pi Operating System (OS)​
+1. Format the microSD Card and Download/Install Raspberry Pi Operating System (OS)​
 ​
 2020-09-08_16-29-10.jpg
 ​
-Note: This step is NOT necessary if you purchased a microSD card with NOOBS pre-installed. If so, then skip to step 7. B. below.​
+> Note: This step is NOT necessary if you purchased a microSD card with NOOBS pre-installed. If so, then skip to step 7. B. below.​
 ​
-(1) Insert your microSD card in a microSD card slot reader on your computer (desktop/laptop) or in a USB microSD card adapter and insert that adapter into a USB port on your computer (desktop/laptop).​
-​
-(2) Click on the following link to utilize the Raspberry Pi Imager, in order to format/image the blank microSD Card for use with the RPi.​
 
-    www.raspberrypi.org
-    Raspberry Pi Downloads - Software for the Raspberry Pi
-    Download free software for Raspberry Pi, including Raspberry Pi Imager, Raspbian, and third-party OS images. Beginners should start with Raspberry Pi Imager
-    www.raspberrypi.org www.raspberrypi.org
+
+(a) Insert your microSD card in a microSD card slot reader on your computer (desktop/laptop) or in a USB microSD card adapter and insert that adapter into a USB port on your computer (desktop/laptop).​
+
+(b) Click on the following link to utilize the Raspberry Pi Imager, in order to format/image the blank microSD Card for use with the RPi.  (www.raspberrypi.org)
 
 ​
 (3) On the downloads page, click on the applicable link depending if you are using a Windows computer or a Mac to perform this task.​
