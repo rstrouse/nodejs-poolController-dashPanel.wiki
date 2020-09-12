@@ -34,23 +34,23 @@ There are several steps in order for the new user to reach the “end-state”, 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) Insert your microSD card in a microSD card slot reader on your computer (desktop/laptop) or in a USB microSD card adapter and insert that adapter into a USB port on your computer (desktop/laptop).​
 
-(b) Click on the following link to utilize the Raspberry Pi Imager, in order to format/image the blank microSD Card for use with the RPi.  (www.raspberrypi.org)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**b**) Click on the following link to utilize the Raspberry Pi Imager, in order to format/image the blank microSD Card for use with the RPi.  (www.raspberrypi.org)
 
 ​
-(3) On the downloads page, click on the applicable link depending if you are using a Windows computer or a Mac to perform this task.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**c**) On the downloads page, click on the applicable link depending if you are using a Windows computer or a Mac to perform this task.​
 ​
 
-    If using a Windows computer, click on the: Raspberry Pi Imager for Windows link.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* If using a **Windows computer**, click on the: **Raspberry Pi Imager for Windows link**.
 
-(a) Save imager.exe file.​
-(b) Navigate to your downloads folder and double click on the imager.exe file to open. Click the “INSTALL” button.​
-(c) It will install the file. When complete, Click “Finish” button.​
-(d) The app will open. Click on the “CHOOSE OS” button and select the Raspberry Pi OS (32-bit) option in the pull-down menu.​
-(e) Click on the “CHOOSE SD CARD” and find the applicable Card Reader Media (the microSD Card) and click on it.​
-(f) Click on the “WRITE” button and confirm you want to continue.​
-(g) Your microSD Card will then be formatted/imaged with the Raspberry Pi OS (32-BIT).​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**1**) Save imager.exe file.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**2**)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**1**)(b) Navigate to your downloads folder and double click on the imager.exe file to open. Click the “INSTALL” button.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**3**) It will install the file. When complete, Click “Finish” button.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**4**) The app will open. Click on the “CHOOSE OS” button and select the Raspberry Pi OS (32-bit) option in the pull-down menu.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**5**) Click on the “CHOOSE SD CARD” and find the applicable Card Reader Media (the microSD Card) and click on it.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**6**) Click on the “WRITE” button and confirm you want to continue.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**7**) Your microSD Card will then be formatted/imaged with the Raspberry Pi OS (32-BIT).​
 ​
-Note: This process can take anywhere between 5 to 15 minutes depending on the speed and power of your computer and your internet speed.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Note**: This process can take anywhere between 5 to 15 minutes depending on the speed and power of your computer and your internet speed.​
 ​
 Upon successful completion of this process, you should then receive a “Write Successful” pop-up window. Click the CONTINUE button and remove the microSD Card from your microSD Card reader and keep handy, as you will require it in step 7. B. below.​
 ​
