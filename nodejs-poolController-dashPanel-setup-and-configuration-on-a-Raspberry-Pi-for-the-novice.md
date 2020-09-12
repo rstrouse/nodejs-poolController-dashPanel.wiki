@@ -24,7 +24,7 @@ There are several steps in order for the new user to reach the “end-state”, 
 
 ## Detailed instructions.
 
-**1**. Format the microSD Card and Download/Install Raspberry Pi Operating System (OS)​
+**1. Format the microSD Card and Download/Install Raspberry Pi Operating System (OS)​**
 ​
 2020-09-08_16-29-10.jpg
 ​
@@ -39,7 +39,7 @@ There are several steps in order for the new user to reach the “end-state”, 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**c**) On the downloads page, click on the applicable link depending if you are using a Windows computer or a Mac to perform this task.​
 ​
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* If using a **Windows computer**, click on the: **Raspberry Pi Imager for Windows link**.
+* &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; If using a **Windows computer**, click on the: **Raspberry Pi Imager for Windows link**.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**1**) Save imager.exe file.​
 
@@ -58,13 +58,14 @@ There are several steps in order for the new user to reach the “end-state”, 
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Note**: This process can take anywhere between 5 to 15 minutes depending on the speed and power of your computer and your internet speed.​
 ​
 
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Upon successful completion of this process, you should then receive a “Write Successful” pop-up window. Click the CONTINUE button and remove the microSD Card from your microSD Card reader and keep handy, as you will require it in step 7. B. below.​
+* &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Upon successful completion of this process, you should then receive a “Write Successful” pop-up window. Click the CONTINUE button and remove the microSD Card from your microSD Card reader and keep handy, as you will require it in step 7. B. below.​
 ​
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**8**) Close the Raspberry Pi window.​
-​
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*If using a **Mac**, click on the: **Raspberry Pi Imager for macOS link**.
+&nbsp;
+
+* &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If using a **Mac**, click on the: **Raspberry Pi Imager for macOS link**.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**1**) Save the imager.dmg file in the downloads folder.​
 
@@ -82,20 +83,22 @@ There are several steps in order for the new user to reach the “end-state”, 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**7**) Click on the “WRITE” button and confirm you want to continue.​
 
-Note: Your Mac may ask you to enter your password to confirm that the Raspberry Pi Imager can make changes.​
-​
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Note**: Your Mac may ask you to enter your password to confirm that the Raspberry Pi Imager can make changes.​
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**8**) Your microSD Card will then be formatted/imaged with the Raspberry Pi OS (32-BIT).​
 ​
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Note**: This process can take anywhere between 2 to 5 minutes depending on the speed and power of your Mac and your internet speed.​
 
 2020-09-08_16-25-23.jpg
 ​
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**9**) Upon successful completion of this process, you should then receive a “Write Successful” pop-up window. Click the​ CONTINUE button and remove the microSD Card from your microSD Card reader and keep handy, as you will require it in step 7. B. below.​
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**10**) Close the Raspberry Pi imager window or quit the Raspberry Pi Imager app.​
-​
 
-**2**. Raspberry Pi Initial Setup and Start-up​
+&nbsp;
+
+**2. Raspberry Pi Initial Setup and Start-up​**
 
 2020-09-08_15-34-22.jpg
 
@@ -114,7 +117,7 @@ Note: Your Mac may ask you to enter your password to confirm that the Raspberry 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**d**) Connect a network cable into the RPi ethernet port. This cable should be connected to your local area network (LAN) via a network hub, switch or router.​
 
 
-Note: This step will not be necessary if Wi-Fi is your preferred method of connecting your RPi to your LAN.​
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Note: This step will not be necessary if Wi-Fi is your preferred method of connecting your RPi to your LAN.​
 ​
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**e**) Connect a suitable power supply (5v, 3A) to the USB Type-C power port.​
@@ -128,33 +131,34 @@ Note: This step will not be necessary if Wi-Fi is your preferred method of conne
 2020-09-08_16-48-56.jpg
 
 
-It is recommended that you click through and complete the wizard in order to realize the options available (some of which are important).​
+* It is recommended that you click through and complete the wizard in order to realize the options available (some of which are important).​
 ​
-If you change the default username / password, don’t forget to note it somewhere as you will need it later.​
+* If you change the default username / password, don’t forget to note it somewhere as you will need it later.​
 
-You may skip the wireless network /Wi-Fi Setup screen if you are not using Wi-Fi to connect your RPi to your LAN.
+* You may skip the wireless network /Wi-Fi Setup screen if you are not using Wi-Fi to connect your RPi to your LAN.
 
 2020-09-08_16-52-32.jpg
 
-Update the software. This will take approximately 1 minute to complete.​
+* Update the software. This will take approximately 1 minute to complete.​
 
-Once you complete the setup options, you will then receive a “Setup Complete window” and restart query. Click the “Restart” button to save the wizard settings.​
+* Once you complete the setup options, you will then receive a “Setup Complete window” and restart query. Click the “Restart” button to save the wizard settings.​
 
-Once the RPi has restarted, you may want to take some time to explore some of the software and configuration menus in the Raspbian GUI interface for familiarization purposes.​
-​
-Note: If you plan on using RealVNC to remote desktop to your RPi, this is a good time to navigate to the applications menu > preferences > Raspberry Pi Configuration > Interfaces menu and click the VNC “Enable” radio button and click the “OK” button.
+* Once the RPi has restarted, you may want to take some time to explore some of the software and configuration menus in the Raspbian GUI interface for familiarization purposes.​
 
-C. Update the RPi Operating System (OS) / Upgrade the RPi Firmware / Install Essential Packages​
+
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Note**: If you plan on using RealVNC to remote desktop to your RPi, this is a good time to navigate to the applications menu > preferences > Raspberry Pi Configuration > Interfaces menu and click the VNC “Enable” radio button and click the “OK” button.
+
+**3. Update the RPi Operating System (OS) / Upgrade the RPi Firmware / Install Essential Packages​**
 
 2020-09-08_15-56-14.jpg
 
 In the steps found in this section and subsequent steps, you will utilize the command-line interface (CLI) or LXTerminal found on the Application Launch Bar at the top of the Raspbian Desktop.​
 
-Note: All of the following Linux commands are case sensitive. Any extra or deleted characters will not work. Also, within the command line-interface or terminal window, the mouse does not always work the same as you might be used to when using GUI interfaces. You may find that using the arrow keys to navigate around the CLI, will work if you need to scroll for some reason.​
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Note**: All of the following Linux commands are case sensitive. Any extra or deleted characters will not work. Also, within the command line-interface or terminal window, the mouse does not always work the same as you might be used to when using GUI interfaces. You may find that using the arrow keys to navigate around the CLI, will work if you need to scroll for some reason.​
 
-Note: You can merely copy/paste the necessary commands within the RPi CLI/LXT. You can do this if you are already controlling your RPi via a desktop remote software application or you can open the Chromium browser on the RPi desktop, navigate to this thread on TFP and open a CLI/LXT window there instead. You may find this method more user friendly. When copying, don’t pick up any extra spaces or characters. Just the commands indicated in bolded/Italic font should be copy/pasted within the command-line.​
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Note**: You can merely copy/paste the necessary commands within the RPi CLI/LXT. You can do this if you are already controlling your RPi via a desktop remote software application or you can open the Chromium browser on the RPi desktop, navigate to this thread on TFP and open a CLI/LXT window there instead. You may find this method more user friendly. When copying, don’t pick up any extra spaces or characters. Just the commands indicated in bolded/Italic font should be copy/pasted within the command-line.​
 
-(1) Open a CLI / LXT window.​
+(A) Open a CLI / LXT window.​
 
 2020-09-08_16-01-19.jpg
 
