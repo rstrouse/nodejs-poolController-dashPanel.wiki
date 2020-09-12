@@ -60,6 +60,7 @@ There are several steps in order for the new user to reach the “end-state”, 
 
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Upon successful completion of this process, you should then receive a “Write Successful” pop-up window. Click the CONTINUE button and remove the microSD Card from your microSD Card reader and keep handy, as you will require it in step 7. B. below.​
 ​
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**8**) Close the Raspberry Pi window.​
 ​
 
@@ -95,148 +96,149 @@ Note: Your Mac may ask you to enter your password to confirm that the Raspberry 
 ​
 
 **2**. Raspberry Pi Initial Setup and Start-up​
-​
+
 2020-09-08_15-34-22.jpg
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) Install the microSD card in the Raspberry Pi computer - Turn the RPi over face down and carefully slide the card into the microSD slot with the label facing you and the card contacts facing down as shown in the illustration.​
 ​
-​
+
 2020-09-08_15-39-58.jpg
 ​
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**b**) Connect a wired or wireless (USB) keyboard and mouse in any of the USB ports.​
 ​
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**c**) Connect a monitor to one of the micro HDMI ports.​
 ​
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**d**) Connect a network cable into the RPi ethernet port. This cable should be connected to your local area network (LAN) via a network hub, switch or router.​
+
+
 Note: This step will not be necessary if Wi-Fi is your preferred method of connecting your RPi to your LAN.​
 ​
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**e**) Connect a suitable power supply (5v, 3A) to the USB Type-C power port.​
 ​
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**f**) Lastly, plug the power supply into a suitable electrical receptacle and switch on the power supply power button or switch (if applicable).​
 
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**g**) You will initially see a red power light next to the USB Type-C power port and a green activity light next to the red light. All good signs. The boot up process should take about 30 seconds to a minute. You should then see the Raspbian Desktop/Welcome Screen upon bootup.​
 ​
+
 2020-09-08_16-48-56.jpg
+
 
 It is recommended that you click through and complete the wizard in order to realize the options available (some of which are important).​
 ​
 If you change the default username / password, don’t forget to note it somewhere as you will need it later.​
-​
-You may skip the wireless network /Wi-Fi Setup screen if you are not using Wi-Fi to connect your RPi to your LAN.​
-​
-​
+
+You may skip the wireless network /Wi-Fi Setup screen if you are not using Wi-Fi to connect your RPi to your LAN.
+
 2020-09-08_16-52-32.jpg
 
 Update the software. This will take approximately 1 minute to complete.​
-​
+
 Once you complete the setup options, you will then receive a “Setup Complete window” and restart query. Click the “Restart” button to save the wizard settings.​
-​
+
 Once the RPi has restarted, you may want to take some time to explore some of the software and configuration menus in the Raspbian GUI interface for familiarization purposes.​
 ​
-Note: If you plan on using RealVNC to remote desktop to your RPi, this is a good time to navigate to the applications menu > preferences > Raspberry Pi Configuration > Interfaces menu and click the VNC “Enable” radio button and click the “OK” button.​
-
-
-
+Note: If you plan on using RealVNC to remote desktop to your RPi, this is a good time to navigate to the applications menu > preferences > Raspberry Pi Configuration > Interfaces menu and click the VNC “Enable” radio button and click the “OK” button.
 
 C. Update the RPi Operating System (OS) / Upgrade the RPi Firmware / Install Essential Packages​
-​
+
 2020-09-08_15-56-14.jpg
 
 In the steps found in this section and subsequent steps, you will utilize the command-line interface (CLI) or LXTerminal found on the Application Launch Bar at the top of the Raspbian Desktop.​
-​
+
 Note: All of the following Linux commands are case sensitive. Any extra or deleted characters will not work. Also, within the command line-interface or terminal window, the mouse does not always work the same as you might be used to when using GUI interfaces. You may find that using the arrow keys to navigate around the CLI, will work if you need to scroll for some reason.​
-​
+
 Note: You can merely copy/paste the necessary commands within the RPi CLI/LXT. You can do this if you are already controlling your RPi via a desktop remote software application or you can open the Chromium browser on the RPi desktop, navigate to this thread on TFP and open a CLI/LXT window there instead. You may find this method more user friendly. When copying, don’t pick up any extra spaces or characters. Just the commands indicated in bolded/Italic font should be copy/pasted within the command-line.​
-​
+
 (1) Open a CLI / LXT window.​
 
 2020-09-08_16-01-19.jpg
 
 (2) # At the command prompt, type or copy/paste: sudo apt update #Tap the Enter/Return key. This command will update the RPi operating system (OS).​
-​
+
 (3) # At the next command prompt, type or copy/paste: sudo apt upgrade #Tap the Enter/Return key. This command will upgrade the RPi firmware.​
-​
+
 (4) # At the next command prompt, type or copy/paste: sudo apt install build-essential #Tap the Enter/Return key. This command will install essential packages.​
-​
+
 Note: When steps (1) through (4) above have been completed, the CLI window should resemble the screen capture below.​
 2020-09-08_16-57-35.jpg
-​
+
 (5) # At the next command prompt, type or copy/paste: bash <(curl -sLhttps://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered #Tap the Enter/Return key.​
-​
+
 NOTE: Answer yes ( y ) – Enter/Return key), to all of the questions.​
-​
+
 Note: This script will remove versions of Node.js prior to version 7.x, and Node-RED and if necessary replace them with Node.js 12.x LTS (erbium) and the latest Node-RED from Npm. It also moves any Node-RED nodes that are globally installed into your user ~/.node-red/node_modules directory, and adds them to your package.json, so that you can manage them with the palette manager. In addition, it also tries to run 'npm rebuild' to refresh any extra nodes you have installed that may have a native binary component.​
-​
+
 Note: In plain language, this script will essentially remove old versions of Node-Red and Node.js and re-install the correct versions. Node-RED is explained in further detail in section 10. B. below.​
-​
+
 Note: When step (5) above is complete, the CLI window should resemble the screen capture below.​
 2020-09-08_17-06-34.jpg
-​
-​
+
 D. Perform two (2) “git clone” command procedures from within the home directory for the nodejs-poolController and the nodejs-poolController-dashPanel packages​
-​
+
 Note: “git clone” is a git command which creates a clone/copy of an existing repository into a new directory. It is also used to create remote-tracking branches for each branch in the cloned repository. It is the most common command which allows users to obtain a development copy of an existing central repository.​
-​
+
 (1) #At the next command prompt, type or copy/paste: https://github.com/tagyoureit/nodejs-poolController #Tap the Enter/Return key. This command will create the /home/nodejs-poolController directory and will also download the poolController package within that directory.​
-​
+
 (2) #At the next command prompt, type or copy/paste: https://github.com/rstrouse/nodejs-poolController-dashPanel #Tap the Enter/Return key. This command will create the /home/nodejs-poolController-dashPanel directory and will also download the dashPanel package within that directory.​
-​
+
 (3) #At the next command prompt, Type: dir #Tap the Enter/Return key. This command will list all directories within the home directory so that you can confirm the above two directory creations.​
-​
+
 Note: When steps (1) through (3) above have been completed, the CLI window should resemble the screen capture below.​
 2020-09-08_17-20-45.jpg
-​
-​
+
 E. Perform Package Installation and Start Commands - First in the (nodejs-poolController) sub-directory and then in the (nodejs-poolController-dashPanel) sub-directory, according to the steps listed below.​
-​
+
 (1) # At the command prompt, type or copy/paste: cd nodejs-poolController # Tap the Enter/Return key. This is a “change directory” command and you will now be in the nodejs-poolController sub-directory.​
-​
+
 (2) # At the next command prompt, type or copy/paste: npm i # Tap the Enter/Return key. This command will install the poolController package.​
-​
+
 Note: When steps (1) through (2) above have been completed, the CLI window should resemble the screen capture below.​
 2020-09-08_17-25-18.jpg
-​
+
 Stop Sign.jpeg
-​
+
 NOTE: The USB to RS485 adapter MUST be connected correctly to the IntelliCenter or *Touch RS485 bus (com port) and then installed in one of the RPi USB ports, prior to the execution of the next command if it is not already installed. Otherwise the nodejs-poolController package will continue to error in a loop, as it continues to search for the IntelliCenter or *Touch system.​
-​
+
 See Section 6. D.) above, for USB to RS485 adapter connection/pin-out guidance.​
-​
+
 (3) # At the next prompt, type or copy/paste: npm start& # Tap the Enter/Return key. This command will start the poolController application. Wait until it states “Configuration Complete” and hit the Enter/Return key. You should be back at the RPi command prompt. This procedure takes approximately two minutes to complete.​
-​
-Note: When step (3) above is complete, the CLI window should resemble the screen capture below.​
+
+Note: When step (3) above is complete, the CLI window should resemble the screen capture below.
 
 2020-09-08_17-33-23.jpg
-​
+
 Note: Don’t worry about any “failed” type messages that you see. Those are normal. They are merely indicating “collisions” on the RS485 bus. All of the pool equipment connected to the RS485 bus cannot read and write on the bus at the same time. But when it happens, then the equipment needs to resend the command and that collision is shown as an error.​
-​
+
 (4) # At the next command prompt, type or copy/paste: cd ../nodejs-poolController-dashPanel​
 # Tap the Enter/Return key. This command will change the directory to the nodejs-poolController-dashPanel sub-directory.​
-​
+
 (5) # At the next command prompt, type or copy/paste: npm i # Tap the Enter/Return key. This command will install the poolController-dashPanel package. Wait until complete.​
-​
+
 6) # At the next command prompt, type or copy/paste: npm start& # Tap the Enter/Return key. This command will start the poolController-dashPanel application. Tap the Enter/Return key. You should be back at the command prompt.​
-​
+
 Note: The user will not be required to perform the start& procedures noted in step E. (2) and step E. (5) above, each time the Raspberry Pi is re-started or re-booted, once the “start script is created and saved. The steps to create and save the start-up script are outlined in step G. below.​
-​
+
 Note: When steps (4) through (6) above have been completed, the CLI window should resemble the screen capture below.​
 2020-09-08_18-02-54.jpg
- 
-
 
 F. Test the nodejs-poolController-dashPanel Client (Pool Control Dashboard)​
-​
+
 (1) Open a “Chromium” browser window on the RPi. Enter" '''http://<ip address>:5150''' in the address/URL window of the browser.​
-​
+
 Note: The IP address needed here is the ip address for your Raspberry pi. If you’re not sure what the IP address of your RPi is, then open a command-line editor window and type: ifconfig # You should find it shown to the right of “inet” on the 2nd line after the command prompt.​
-​
+
 (2) CONGRATULATIONS!!…. If all of the instructions above were followed correctly and there are no issues with the physical RS485 connection between the RPi and the IntelliCenter or *Touch RS485 (Serial COM Port), then you should see something like the following on the Chromium browser on your RPi.​
-​
+
 2020-09-08_18-27-45.jpg
-​
+
 Note: If you see the Pool Control Dashboard but it says "UNKNOWN MODEL” where it should say IntelliCenter i****, then perform the following steps:​
-​
-Reboot the RPi (Menu > Logout > Reboot).​
+
+Reboot the RPi (Menu > Logout > Reboot).
 
 Open a CLI or LXT window and type or copy/paste the following commands:​
 
@@ -249,21 +251,21 @@ cd ../nodejs-poolController-dashPanel​
 npm start&​
 
 Perform step F. (1) a second time. You should now be good to go.​
-​
+
 (3) Now you may do the same on a browser window on your desktop/laptop. However, if you don’t see your Pool Control DashPanel correctly on a browser window on your laptop/desktop or any mobile device, try changing the IP address in the dashPanel.​
-​
+
 It’s very simple. In the browser/dashPanel on the RPi, navigate to the Settings > Connections window and change the ip address in the window and click apply. DO NOT change the port setting of (4200) however.​
-​
+
 2020-09-06_18-41-41.jpg
-​
+
 G. Create and Save the Start-up Script​
-​
+
 The nodejs-PoolController-dashPanel wouldn’t be as much fun, if every time that you Logout > Shutdown or Reboot, you had to navigate back to those two sub-directories that you created and individually perform a npm start& command in the command-line editor.​
-​
+
 Although, once everything is configured correctly, you really shouldn’t need to power down your RPi very often at all. But still, it sure would be handy if both components of the Pool Control Dashboard, just started up automatically upon RPi power-up.​
-​
+
 There are a couple of methods to perform this task but the following certainly seems to be the most user-friendly. Credit: @cmc0619​
-​
+
 (1) Open a command-line interface (CLI) window.​
 
 (2) # Type or copy/paste: sudo nano /etc/rc.local #Tap the Enter/Return key. This command will open a GNU text editor on the RPi desktop.​
@@ -292,13 +294,15 @@ Note: When steps (1) through (3) above have been completed, the CLI window shoul
 (8) Lastly, on your Raspian desktop (GUI), navigate to your applications menu (RPi icon, top left corner) > Logout > Reboot.​
 
 (9) Once your Raspberry Pi completely reboots, open a browser window anywhere (RPi, Desktop/Laptop, Mobile app) and enter: http://<ip address>:5150 #Your Pool Control Dashboard should open up.​
-​
+
 It should be noted that the Pool Control Dashboard has been tested for compatibility on the following browsers: Mozilla Firefox, Google Chrome, Apple Safari and Microsoft Edge. The URL of your Pool Control Dashboard can be bookmarked in any of your favorite browsers. Then you can easily open up your Pool Control Dashboard with a simple click.​
-​
+
 In addition and while using Apple Safari, the Pool Control Dashboard has been tested on an Apple iPad and iPhone. The Pool Control Dashboard looks outstanding on an iPad.​
-​
+
 When using the Pool Control Dashboard on an Apple iPhone, the following steps are necessary to optimize the page size window for the Pool Control Dashboard.​
 
-    In the address window of Safari, click the Safari options button indicated by the “aA” symbol in the Safari address bar.
-    Reduce the font size to 50%.
-    Turn the iPhone sideways (landscape) to see the entire Pool Control Dashboard
+In the address window of Safari, click the Safari options button indicated by the “aA” symbol in the Safari address bar.
+
+Reduce the font size to 50%.
+
+Turn the iPhone sideways (landscape) to see the entire Pool Control Dashboard
