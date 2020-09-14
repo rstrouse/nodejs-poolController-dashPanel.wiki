@@ -6,21 +6,24 @@ There are several steps in order for the new user to reach the “end-state”, 
 **Note**: If you have zero experience with a Raspberry Pi, I would highly recommend the Official Raspberry Pi Beginner’s Guide The Official Raspberry Pi Beginner's Guide v2 before you get started. It’s not particularly necessary, but it did really help me to get “off the ground” initially and I continue to use it as a reference guide, as I continue to explore and experiment with different Raspberry Pi’s and their configurations.
 
 
-* Format the microSD Card and Download/Install Raspberry Pi Operating System (OS).
-
+* **Format the microSD Card and Download/Install Raspberry Pi Operating System (OS).**
 > &nbsp;&nbsp;&nbsp;**Note**: This step is NOT necessary if you purchased a microSD card with NOOBS pre-installed.
 
-* Raspberry Pi Initial Setup and Start-up.
+* **Raspberry Pi Initial Setup and Start-up.**
 
-* Update the RPi operating system (OS) / Upgrade the RPi Firmware / Install Essential Packages.
+* ****Update the RPi operating system (OS) / Upgrade the RPi Firmware / Install Essential Packages.**
 
-* Perform two (2) “git clone” command procedures within the home/directory for the nodejs-poolController and the nodejs-poolController-dashPanel packages.
+* **Perform two (2) “git clone” command procedures within the home/directory for the nodejs-poolController and the nodejs-poolController-dashPanel packages.**
 
-* Perform Package Installation and Start commands. First in the (nodejs-poolController) sub-directory and then in the (nodejs-poolController-dashPanel) sub-directory.
+* **Perform Package Installation and Start commands. First in the (nodejs-poolController) sub-directory and then in the (nodejs-poolController-dashPanel) sub-directory.**
      
-* Test the nodejs-poolController-dashPanel Client (Pool Control Dashboard).
+* **Test the nodejs-poolController-dashPanel Client (Pool Control Dashboard).**
+
+* **Configure poolController Settings > Connections**
      
-* Create and Save the Start-up Script.
+* **Create and Save the Start-up Script.**
+
+&nbsp;
 
 ## Detailed instructions.
 
@@ -220,11 +223,11 @@ Note: When step (3) above is complete, the CLI window should resemble the screen
 Note: Don’t worry about any “failed” type messages that you see. Those are normal. They are merely indicating “collisions” on the RS485 bus. All of the pool equipment connected to the RS485 bus cannot read and write on the bus at the same time. But when it happens, then the equipment needs to resend the command and that collision is shown as an error.​
 
 (4) # At the next command prompt, type or copy/paste: cd ../nodejs-poolController-dashPanel​
-# Tap the Enter/Return key. This command will change the directory to the nodejs-poolController-dashPanel sub-directory.​
+Tap the Enter/Return key. This command will change the directory to the nodejs-poolController-dashPanel sub-directory.​
 
 (5) # At the next command prompt, type or copy/paste: npm i # Tap the Enter/Return key. This command will install the poolController-dashPanel package. Wait until complete.​
 
-6) # At the next command prompt, type or copy/paste: npm start& # Tap the Enter/Return key. This command will start the poolController-dashPanel application. Tap the Enter/Return key. You should be back at the command prompt.​
+(6) # At the next command prompt, type or copy/paste: npm start& # Tap the Enter/Return key. This command will start the poolController-dashPanel application. Tap the Enter/Return key. You should be back at the command prompt.​
 
 Note: The user will not be required to perform the start& procedures noted in step E. (2) and step E. (5) above, each time the Raspberry Pi is re-started or re-booted, once the “start script is created and saved. The steps to create and save the start-up script are outlined in step G. below.​
 
@@ -232,38 +235,69 @@ Note: When steps (4) through (6) above have been completed, the CLI window shoul
 2020-09-08_18-02-54.jpg
 
 F. Test the nodejs-poolController-dashPanel Client (Pool Control Dashboard)​
+​
+Open a “Chromium” browser window (the chromium browser icon is located on the Raspian Applications Launch Bar). Enter" '''http://<ip address>:5150''' in the address/URL window of the browser.​
 
-(1) Open a “Chromium” browser window on the RPi. Enter" '''http://<ip address>:5150''' in the address/URL window of the browser.​
+Note: The IP address needed here is the ip address for your Raspberry pi. If you’re not sure what the IP address of your RPi is, then open a command-line editor window and type: ifconfig #You should find it shown to the right of “inet” on the 2nd line after the command prompt.​
 
-Note: The IP address needed here is the ip address for your Raspberry pi. If you’re not sure what the IP address of your RPi is, then open a command-line editor window and type: ifconfig # You should find it shown to the right of “inet” on the 2nd line after the command prompt.​
-
-(2) CONGRATULATIONS!!…. If all of the instructions above were followed correctly and there are no issues with the physical RS485 connection between the RPi and the IntelliCenter or *Touch RS485 (Serial COM Port), then you should see something like the following on the Chromium browser on your RPi.​
+CONGRATULATIONS!!…. Assuming all of the instructions in the section above were followed correctly and there are no issues with the physical RS485 connection between the RPi and the IntelliCenter or *Touch RS485 (Serial COM Port), then you should see something that appears similar to the screen capture below, in the Chromium browser on your RPi.​
 
 2020-09-08_18-27-45.jpg
 
-Note: If you see the Pool Control Dashboard but it says "UNKNOWN MODEL” where it should say IntelliCenter i****, then perform the following steps:​
+Note: However, if you see the Pool Control Dashboard but it says "UNKNOWN MODEL” where it should say IntelliCenter i****, then one of the two steps outlined in 7. G below, should be performed.​
 
-Reboot the RPi (Menu > Logout > Reboot).
+G. Configure poolController Settings > Connections​
 
-Open a CLI or LXT window and type or copy/paste the following commands:​
+There are two methods to configure the dashPanel so that it finds the server address of the nodejs-poolController. The first method which configures and utilizes "SSDP" (step 7. G. (1) ), is preferable but requires a bit more work. In addition, the "SSDP" method must be used if the "apply" button is greyed out.​
 
-cd nodejs-poolController​
+Note: SSDP is a network protocol that allows for dashPanel discovery of the nodejs-poolController from any device within your network (LAN).​
 
-npm start&​
+The second method (step 7. G. (2) ) is a bit simpler but will NOT provide overall flexibility for the dashPanel to find the poolController server address in the long run from various devices within your network.​
 
-cd ../nodejs-poolController-dashPanel​
+(1) Configure for SSDP in the config.json file​
 
-npm start&​
+(a) On your RPi or from your remote desktop app and click on the "File Manager" icon located on the Raspian Applications Launch Bar.​
 
-Perform step F. (1) a second time. You should now be good to go.​
+(b) Double click on the "nodejs-poolController-next" folder.​
 
-(3) Now you may do the same on a browser window on your desktop/laptop. However, if you don’t see your Pool Control DashPanel correctly on a browser window on your laptop/desktop or any mobile device, try changing the IP address in the dashPanel.​
+2020-09-13_13-44-21.jpg
+2020-09-13_13-53-44.jpg
 
-It’s very simple. In the browser/dashPanel on the RPi, navigate to the Settings > Connections window and change the ip address in the window and click apply. DO NOT change the port setting of (4200) however.​
+(c) Double click on the "config.json" file.​
+
+(d) In the file manager menu bar, click "Search > find" and enter "ssdp" in the pop-up text box.​
+
+(e Replace the word "false" with the word "true". DO NOT PRESS ENTER AND DO NOT ADD ANY EXTRA CHARACTERS HERE.​
+
+2020-09-13_13-58-38.jpg
+
+(f) In the file manager menu bar, click file > save.​
+
+(g) Click the "raspberry" icon (applications menu) in the Raspian Applications Launch Bar and navigate to Shutdown > Reboot.​
+
+(h) Once the RPi reboots, open a “Chromium” browser window on the RPi. Enter" ''http://<ip address>:5150'' in the address/URL window of the browser.​
+
+(i) Click on the 3-bar menu icon in the upper RH corner. Click on the "Connections" tab.​
+
+(j) Click on the Server pull-down arrow and click the applicable protocol. Most will use the "http" protocol here. However, if you don't want someone on your network to "sniff" the fact that you are activating the "Spa Circuit Group", at 1:30 in the morning, then feel free to use the "https:" protocol instead.​
+
+(k) Click on the "Find Server" button. The "Find Pool Controller" pop-up window should appear indicating that the nodejs-poolController server(s) found.
+
+2020-09-13_14-18-35.jpg
+
+(l). "X" out of that window. Click somewhere on the Pool Control Dashboard which will cause the Settings box to disappear.​
+
+You can now use the nodejs-poolController-dashPanel on any device on your network and not have to worry about re-entering your RPi address in the IP window of the Pool Controller Dashboard in the future.​
+
+Note: I believe that there is a method to utilize the CLI and Linux commands to configure SSDP as well. Currently, I do not know the commands. However, I will attempt to obtain them and then I will post them here alongside the "GUI" method outlined above.​
+
+(2) Change the IP address within the Pool Control Dashboard. The following steps can be used to configure the IP address within the Pool Control Dashboard. I have experienced long term connectivity issues using this method.​
+
+In the browser/dashPanel on the RPi, navigate to the Settings > Connections window and change the IP address in the window and click apply. DO NOT change the port setting of (4200) however.​
 
 2020-09-06_18-41-41.jpg
 
-G. Create and Save the Start-up Script​
+H. Create and Save the Start-up Script​
 
 The nodejs-PoolController-dashPanel wouldn’t be as much fun, if every time that you Logout > Shutdown or Reboot, you had to navigate back to those two sub-directories that you created and individually perform a npm start& command in the command-line editor.​
 
