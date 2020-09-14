@@ -304,7 +304,7 @@ The nodejs-PoolController-dashPanel wouldn’t be as much fun, if every time tha
 
 Although, once everything is configured correctly, you really shouldn’t need to power down your RPi very often at all. But still, it sure would be handy if both components of the Pool Control Dashboard, just started up automatically upon RPi power-up.​
 
-There are a couple of methods to perform this task but the following certainly seems to be the most user-friendly. Credit: @cmc0619​
+There are a couple of methods to perform this task but the following certainly seems to be the most user-friendly. Credit: **cmc0619**​
 
 nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) Open a command-line interface (CLI) window.​
 
