@@ -11,7 +11,7 @@ There are several steps in order for the new user to reach the “end-state”, 
 
 * **Raspberry Pi Initial Setup and Start-up.**
 
-* ****Update the RPi operating system (OS) / Upgrade the RPi Firmware / Install Essential Packages.**
+* **Update the RPi operating system (OS) / Upgrade the RPi Firmware / Install Essential Packages.**
 
 * **Perform two (2) “git clone” command procedures within the home/directory for the nodejs-poolController and the nodejs-poolController-dashPanel packages.**
 
