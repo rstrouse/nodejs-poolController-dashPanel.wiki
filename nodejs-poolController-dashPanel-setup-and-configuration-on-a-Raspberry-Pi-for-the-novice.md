@@ -106,13 +106,15 @@ There are several steps in order for the new user to reach the “end-state”, 
 
 **2. Raspberry Pi Initial Setup and Start-up​**
 
-2020-09-08_15-34-22.jpg
+<img src="https://user-images.githubusercontent.com/52094163/93140714-c5f6c580-f697-11ea-9638-9745ebd50a46.jpg" width="500" height="332">
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) Install the microSD card in the Raspberry Pi computer - Turn the RPi over face down and carefully slide the card into the microSD slot with the label facing you and the card contacts facing down as shown in the illustration.​
-​
 
-2020-09-08_15-39-58.jpg
-​
+
+<img src="https://user-images.githubusercontent.com/52094163/93140070-add27680-f696-11ea-85e0-a535f3ac2ad2.jpg" width="190" height="105">
+
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**b**) Connect a wired or wireless (USB) keyboard and mouse in any of the USB ports.​
 ​
@@ -134,7 +136,7 @@ There are several steps in order for the new user to reach the “end-state”, 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**g**) You will initially see a red power light next to the USB Type-C power port and a green activity light next to the red light. All good signs. The boot up process should take about 30 seconds to a minute. You should then see the Raspbian Desktop/Welcome Screen upon bootup.​
 ​
 
-2020-09-08_16-48-56.jpg
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93141163-8e3c4d80-f698-11ea-860d-c8a7ab909b0b.jpg" width="550" height="275">
 
 
 * It is recommended that you click through and complete the wizard in order to realize the options available (some of which are important).​
