@@ -207,7 +207,8 @@ Note: In plain language, this script will essentially remove old versions of Nod
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**c**) #At the next command prompt, Type: dir #Tap the Enter/Return key. This command will list all directories within the home directory so that you can confirm the above two directory creations.​
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Note**: When steps (1) through (3) above have been completed, the CLI window should resemble the screen capture below.​
-2020-09-08_17-20-45.jpg
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93144624-4967e500-f69f-11ea-8398-81f7a650abca.jpg" width="500" height="300">
 
 **5. Perform Package Installation and Start Commands - First in the (nodejs-poolController) sub-directory and then in the (nodejs-poolController-dashPanel) sub-directory, according to the steps listed below.​**
 
@@ -217,9 +218,11 @@ Note: In plain language, this script will essentially remove old versions of Nod
 
 Note: When steps (a) through (b) above have been completed, the CLI window should resemble the screen capture below.​
 
-2020-09-08_17-25-18.jpg
+<img src="https://user-images.githubusercontent.com/52094163/93144776-a19ee700-f69f-11ea-9cd1-0c2dc6e70227.jpg" width="550" height="340">&nbsp;
+&nbsp;
 
-Stop Sign.jpeg
+<img src="https://user-images.githubusercontent.com/52094163/93144990-2a1d8780-f6a0-11ea-87dd-98fbb3bd9287.jpeg" width="300" height="300">
+
 
 > **NOTE**: The USB to RS485 adapter MUST be connected correctly to the IntelliCenter or *Touch RS485 bus (com port) and then installed in one of the RPi USB ports, prior to the execution of the next command if it is not already installed. Otherwise the nodejs-poolController package will continue to error in a loop, as it continues to search for the IntelliCenter or *Touch system.​
 
@@ -229,7 +232,7 @@ See Section 6. D.) above, for USB to RS485 adapter connection/pin-out guidance.�
 
 **Note**: When step (3) above is complete, the CLI window should resemble the screen capture below.
 
-2020-09-08_17-33-23.jpg
+<img src="https://user-images.githubusercontent.com/52094163/93145295-d3647d80-f6a0-11ea-8caf-2f35b4779788.jpg" width="600" height="350">
 
 > **Note**: Don’t worry about any “failed” type messages that you see. Those are normal. They are merely indicating “collisions” on the RS485 bus. All of the pool equipment connected to the RS485 bus cannot read and write on the bus at the same time. But when it happens, then the equipment needs to resend the command and that collision is shown as an error.​
 
