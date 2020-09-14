@@ -145,20 +145,21 @@ There are several steps in order for the new user to reach the “end-state”, 
 
 * You may skip the wireless network /Wi-Fi Setup screen if you are not using Wi-Fi to connect your RPi to your LAN.
 
-2020-09-08_16-52-32.jpg
-
 * Update the software. This will take approximately 1 minute to complete.​
 
 * Once you complete the setup options, you will then receive a “Setup Complete window” and restart query. Click the “Restart” button to save the wizard settings.​
 
 * Once the RPi has restarted, you may want to take some time to explore some of the software and configuration menus in the Raspbian GUI interface for familiarization purposes.​
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93142900-b8433f00-f69b-11ea-8caf-ae2b1ba41677.jpg" width="350" height="175">
+
+
 
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Note**: If you plan on using RealVNC to remote desktop to your RPi, this is a good time to navigate to the applications menu > preferences > Raspberry Pi Configuration > Interfaces menu and click the VNC “Enable” radio button and click the “OK” button.
 
 **3. Update the RPi Operating System (OS) / Upgrade the RPi Firmware / Install Essential Packages​**
 
-2020-09-08_15-56-14.jpg
+<img src="https://user-images.githubusercontent.com/52094163/93143079-1112d780-f69c-11ea-8b36-98dfa761a884.jpg" width="300" height="175">
 
 In the steps found in this section and subsequent steps, you will utilize the command-line interface (CLI) or LXTerminal found on the Application Launch Bar at the top of the Raspbian Desktop.​
 
@@ -168,7 +169,8 @@ In the steps found in this section and subsequent steps, you will utilize the co
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) Open a CLI / LXT window.​
 
-2020-09-08_16-01-19.jpg
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93143294-7cf54000-f69c-11ea-9ed2-53199e92a4ec.jpg" width="550" height="116">
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**b**) # At the command prompt, type or copy/paste: sudo apt update #Tap the Enter/Return key. This command will update the RPi operating system (OS).​
 
@@ -176,8 +178,10 @@ In the steps found in this section and subsequent steps, you will utilize the co
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**d**) # At the next command prompt, type or copy/paste: sudo apt install build-essential #Tap the Enter/Return key. This command will install essential packages.​
 
-Note: When steps (1) through (4) above have been completed, the CLI window should resemble the screen capture below.​
-2020-09-08_16-57-35.jpg
+* **Note**: When steps (1) through (4) above have been completed, the CLI window should resemble the screen capture below.​
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93143680-3ce28d00-f69d-11ea-8bfc-97889e879d9e.jpg" width="530" height="310">
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**e**) # At the next command prompt, type or copy/paste: bash <(curl -sLhttps://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered #Tap the Enter/Return key.​
 
@@ -189,7 +193,9 @@ Note: In plain language, this script will essentially remove old versions of Nod
 
 **> Note**: When step (5) above is complete, the CLI window should resemble the screen capture below.​
 
-2020-09-08_17-06-34.jpg
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93144012-ea55a080-f69d-11ea-86f6-6f35b899d1ae.jpg" width="500" height="350">
+
+
 
 **4. Perform two (2) “git clone” command procedures from within the home directory for the nodejs-poolController and the nodejs-poolController-dashPanel packages​**
 
