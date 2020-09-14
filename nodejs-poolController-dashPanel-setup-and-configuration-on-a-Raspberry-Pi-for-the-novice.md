@@ -25,11 +25,11 @@ There are several steps in order for the new user to reach the “end-state”, 
 
 &nbsp;
 
-## Detailed instructions.
+## **Detailed instructions**.
 
 **1. Format the microSD Card and Download/Install Raspberry Pi Operating System (OS)​**
 
-​<img src="https://user-images.githubusercontent.com/52094163/93132636-dc4a5480-f68a-11ea-8a82-61133fe2ae8f.jpg" width="300" height="147">
+​&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93132636-dc4a5480-f68a-11ea-8a82-61133fe2ae8f.jpg" width="300" height="147">
 
 
 >**Note**: This step is NOT necessary if you purchased a microSD card with NOOBS pre-installed. If so, then skip to step 7. B. below.​
@@ -77,7 +77,9 @@ There are several steps in order for the new user to reach the “end-state”, 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**3**) Drag and drop the Raspberry Pi Imager.app to your applications folder.​
 
-2020-09-06_13-13-38.jpg
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93134257-5b408c80-f68d-11ea-8737-61d2f69eaadc.jpg" width="300" height="147">
+
 
 ​&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**4**) Open launchpad and locate and open the Raspberry Pi Imager app.​
 
@@ -93,8 +95,8 @@ There are several steps in order for the new user to reach the “end-state”, 
 ​
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Note**: This process can take anywhere between 2 to 5 minutes depending on the speed and power of your Mac and your internet speed.​
 
-2020-09-08_16-25-23.jpg
-​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93134829-2d0f7c80-f68e-11ea-9d4c-7615b4592f3a.jpg" width="300" height="147">
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**9**) Upon successful completion of this process, you should then receive a “Write Successful” pop-up window. Click the​ CONTINUE button and remove the microSD Card from your microSD Card reader and keep handy, as you will require it in step 7. B. below.​
 
