@@ -292,7 +292,7 @@ You can now use the nodejs-poolController-dashPanel on any device on your networ
 
 > **Note**: I believe that there is a method to utilize the CLI and Linux commands to configure SSDP as well. Currently, I do not know the commands. However, I will attempt to obtain them and then I will post them here alongside the "GUI" method outlined above.​
 
-**(2)** Change the IP address within the Pool Control Dashboard. The following steps can be used to configure the IP address within the Pool Control Dashboard. I have experienced long term connectivity issues using this method.​
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**b**) Change the IP address within the Pool Control Dashboard. The following steps can be used to configure the IP address within the Pool Control Dashboard. I have experienced long term connectivity issues using this method.​
 
 In the browser/dashPanel on the RPi, navigate to the Settings > Connections window and change the IP address in the window and click apply. DO NOT change the port setting of (4200) however.​
 
@@ -306,43 +306,40 @@ Although, once everything is configured correctly, you really shouldn’t need t
 
 There are a couple of methods to perform this task but the following certainly seems to be the most user-friendly. Credit: @cmc0619​
 
-(1) Open a command-line interface (CLI) window.​
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) Open a command-line interface (CLI) window.​
 
-(2) # Type or copy/paste: sudo nano /etc/rc.local #Tap the Enter/Return key. This command will open a GNU text editor on the RPi desktop.​
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**b**) # Type or copy/paste: sudo nano /etc/rc.local #Tap the Enter/Return key. This command will open a GNU text editor on the RPi desktop.​
 
-(3) # Arrow down to between the “exit 0” and the “fi”, Type or copy/paste the following script within the GNU text editing field, between the “exit 0” and the “fi”:​
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**c**) # Arrow down to between the “exit 0” and the “fi”, Type or copy/paste the following script within the GNU text editing field, between the “exit 0” and the “fi”:​
 
 cd ~pi/nodejs-poolController​
-
 npm start&​
-
 cd ~pi/nodejs-poolController-dashPanel​
-
 npm start&​
 ​
-Note: When steps (1) through (3) above have been completed, the CLI window should resemble the screen capture below.​
+> **Note**: When steps (1) through (3) above have been completed, the CLI window should resemble the screen capture below.​
 2020-09-08_19-05-19.jpg
 
-(4) Then tap CNTL X to exit.​
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**d**) Then tap CNTL X to exit.​
 
-(5) Answer Yes by tapping the Y key.​
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**e**) Answer Yes by tapping the Y key.​
 
-(6) At the “File Name to Write: /etc/rc.local” prompt, tap the Enter/Return key.​
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**f**) At the “File Name to Write: /etc/rc.local” prompt, tap the Enter/Return key.​
 
-(7) The GNU text editing window will close and you will be returned back to the Linux command prompt.​
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**g**) The GNU text editing window will close and you will be returned back to the Linux command prompt.​
 
-(8) Lastly, on your Raspian desktop (GUI), navigate to your applications menu (RPi icon, top left corner) > Logout > Reboot.​
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**h**) Lastly, on your Raspian desktop (GUI), navigate to your applications menu (RPi icon, top left corner) > Logout > Reboot.​
 
-(9) Once your Raspberry Pi completely reboots, open a browser window anywhere (RPi, Desktop/Laptop, Mobile app) and enter: http://<ip address>:5150 #Your Pool Control Dashboard should open up.​
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**i**) Once your Raspberry Pi completely reboots, open a browser window anywhere (RPi, Desktop/Laptop, Mobile app) and enter: http://<ip address>:5150 #Your Pool Control Dashboard should open up.​
 
-It should be noted that the Pool Control Dashboard has been tested for compatibility on the following browsers: Mozilla Firefox, Google Chrome, Apple Safari and Microsoft Edge. The URL of your Pool Control Dashboard can be bookmarked in any of your favorite browsers. Then you can easily open up your Pool Control Dashboard with a simple click.​
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* It should be noted that the Pool Control Dashboard has been tested for compatibility on the following browsers: Mozilla Firefox, Google Chrome, Apple Safari and Microsoft Edge. The URL of your Pool Control Dashboard can be bookmarked in any of your favorite browsers. Then you can easily open up your Pool Control Dashboard with a simple click.​
 
-In addition and while using Apple Safari, the Pool Control Dashboard has been tested on an Apple iPad and iPhone. The Pool Control Dashboard looks outstanding on an iPad.​
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* In addition and while using Apple Safari, the Pool Control Dashboard has been tested on an Apple iPad and iPhone. The Pool Control Dashboard looks outstanding on an iPad.​
 
-When using the Pool Control Dashboard on an Apple iPhone, the following steps are necessary to optimize the page size window for the Pool Control Dashboard.​
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* When using the Pool Control Dashboard on an Apple iPhone, the following steps are necessary to optimize the page size window for the Pool Control Dashboard.​
 
-In the address window of Safari, click the Safari options button indicated by the “aA” symbol in the Safari address bar.
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* In the address window of Safari, click the Safari options button indicated by the “aA” symbol in the Safari address bar.
 
-Reduce the font size to 50%.
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* Reduce the font size to 50%.
 
-Turn the iPhone sideways (landscape) to see the entire Pool Control Dashboard
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* Turn the iPhone sideways (landscape) to see the entire Pool Control Dashboard
