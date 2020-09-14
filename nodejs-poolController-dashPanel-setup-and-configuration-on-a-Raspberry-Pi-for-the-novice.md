@@ -28,10 +28,11 @@ There are several steps in order for the new user to reach the “end-state”, 
 ## Detailed instructions.
 
 **1. Format the microSD Card and Download/Install Raspberry Pi Operating System (OS)​**
-​
-2020-09-08_16-29-10.jpg
-​
->Note: This step is NOT necessary if you purchased a microSD card with NOOBS pre-installed. If so, then skip to step 7. B. below.​
+
+​<img src="https://user-images.githubusercontent.com/52094163/93132636-dc4a5480-f68a-11ea-8a82-61133fe2ae8f.jpg" width="300" height="147">
+
+
+>**Note**: This step is NOT necessary if you purchased a microSD card with NOOBS pre-installed. If so, then skip to step 7. B. below.​
 ​
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) Insert your microSD card in a microSD card slot reader on your computer (desktop/laptop) or in a USB microSD card adapter and insert that adapter into a USB port on your computer (desktop/laptop).​
