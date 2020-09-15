@@ -185,13 +185,13 @@ In the steps found in this section and subsequent steps, you will utilize the co
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**e**) # At the next command prompt, type or copy/paste: bash <(curl -sLhttps://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered #Tap the Enter/Return key.​
 
-**> NOTE**: Answer yes ( y ) – Enter/Return key), to all of the questions.​
+> **NOTE**: Answer yes ( y ) – Enter/Return key), to all of the questions.​
 
 > * Note: This script will remove versions of Node.js prior to version 7.x, and Node-RED and if necessary replace them with Node.js 12.x LTS (erbium) and the latest Node-RED from Npm. It also moves any Node-RED nodes that are globally installed into your user ~/.node-red/node_modules directory, and adds them to your package.json, so that you can manage them with the palette manager. In addition, it also tries to run 'npm rebuild' to refresh any extra nodes you have installed that may have a native binary component.​
 
-Note: In plain language, this script will essentially remove old versions of Node-Red and Node.js and re-install the correct versions. Node-RED is explained in further detail in section 10. B. below.​
+> **Note: In plain language, this script will essentially remove old versions of Node-Red and Node.js and re-install the correct versions. Node-RED is explained in further detail in section 10. B. below.​
 
-**> Note**: When step (5) above is complete, the CLI window should resemble the screen capture below.​
+> **Note**: When step (5) above is complete, the CLI window should resemble the screen capture below.​
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93144012-ea55a080-f69d-11ea-86f6-6f35b899d1ae.jpg" width="500" height="350">
 
@@ -199,7 +199,7 @@ Note: In plain language, this script will essentially remove old versions of Nod
 
 **4. Perform two (2) “git clone” command procedures from within the home directory for the nodejs-poolController and the nodejs-poolController-dashPanel packages​**
 
->  **Note**: “git clone” is a git command which creates a clone/copy of an existing repository into a new directory. It is also used to create remote-tracking branches for each branch in the cloned repository. It is the most common command which allows users to obtain a development copy of an existing central repository.​
+> **Note**: “git clone” is a git command which creates a clone/copy of an existing repository into a new directory. It is also used to create remote-tracking branches for each branch in the cloned repository. It is the most common command which allows users to obtain a development copy of an existing central repository.​
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) #At the next command prompt, type or copy/paste: https://github.com/tagyoureit/nodejs-poolController #Tap the Enter/Return key. This command will create the /home/nodejs-poolController directory and will also download the poolController package within that directory.​
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**b**) #At the next command prompt, type or copy/paste: https://github.com/rstrouse/nodejs-poolController-dashPanel #Tap the Enter/Return key. This command will create the /home/nodejs-poolController-dashPanel directory and will also download the dashPanel package within that directory.​
