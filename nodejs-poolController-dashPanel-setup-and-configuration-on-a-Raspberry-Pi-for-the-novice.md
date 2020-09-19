@@ -258,9 +258,9 @@ Open a “Chromium” browser window (the chromium browser icon is located on th
 **CONGRATULATIONS!!…** Assuming all of the instructions in the section above were followed correctly and there are no issues with the physical RS485 connection between the RPi and the IntelliCenter or *Touch RS485 (Serial COM Port), then you should see something that appears similar to the screen capture below, in the Chromium browser on your RPi.​
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93685705-1db17a00-fa66-11ea-80c0-7e49d3c436fc.jpg" width="500" height="450">
+<img src="https://user-images.githubusercontent.com/52094163/93685705-1db17a00-fa66-11ea-80c0-7e49d3c436fc.jpg" width="500" height="450">
 
-> Note: However, if you see the Pool Control Dashboard but it says "UNKNOWN MODEL” where it should say IntelliCenter i****, then one of the two steps outlined in 7. G below, should be performed.​
+> **Note**: However, if you see the Pool Control Dashboard but it says "UNKNOWN MODEL” where it should say IntelliCenter i****, then one of the two steps outlined in 7. G below, should be performed.​
 
 **7**. Configure poolController Settings > Connections​
 
@@ -276,9 +276,8 @@ nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) Configure for SSDP in the config.json file�
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**2**) Double click on the "nodejs-poolController-next" folder.​
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93685900-80efdc00-fa67-11ea-9c9d-e8e772ee95e5.jpg" width="450" height="300">
-
-<img src="https://user-images.githubusercontent.com/52094163/93685973-01164180-fa68-11ea-9bd2-c9e28aeffd54.jpg" width="450" height="300">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93685900-80efdc00-fa67-11ea-9c9d-e8e772ee95e5.jpg" width="400" height="250">
+<img src="https://user-images.githubusercontent.com/52094163/93685973-01164180-fa68-11ea-9bd2-c9e28aeffd54.jpg" width="400" height="250">
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**3**) Double click on the "config.json" file.​
@@ -306,13 +305,13 @@ nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) Configure for SSDP in the config.json file�
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**12**) "X" out of that window. Click somewhere on the Pool Control Dashboard which will cause the Settings box to disappear.​
 
-You can now use the nodejs-poolController-dashPanel on any device on your network and not have to worry about re-entering your RPi address in the IP window of the Pool Controller Dashboard in the future.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;You can now use the nodejs-poolController-dashPanel on any device on your network and not have to worry about re-entering your RPi address in the IP window of the Pool Controller Dashboard in the future.​
 
 > **Note**: I believe that there is a method to utilize the CLI and Linux commands to configure SSDP as well. Currently, I do not know the commands. However, I will attempt to obtain them and then I will post them here alongside the "GUI" method outlined above.​
 
-nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**b**) Change the IP address within the Pool Control Dashboard. The following steps can be used to configure the IP address within the Pool Control Dashboard. I have experienced long term connectivity issues using this method.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**b**) Change the IP address within the Pool Control Dashboard. The following steps can be used to configure the IP address within the Pool Control Dashboard. I have experienced long term connectivity issues using this method.​
 
-In the browser/dashPanel on the RPi, navigate to the Settings > Connections window and change the IP address in the window and click apply. DO NOT change the port setting of (4200) however.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In the browser/dashPanel on the RPi, navigate to the Settings > Connections window and change the IP address in the window and click apply. DO NOT change the port setting of (4200) however.​
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93686289-20ae6980-fa6a-11ea-885b-17e3257bd2f7.jpg" width="500" height="225">
@@ -325,19 +324,24 @@ Although, once everything is configured correctly, you really shouldn’t need t
 
 There are a couple of methods to perform this task but the following certainly seems to be the most user-friendly. Credit: **cmc0619**​
 
-nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) Open a command-line interface (CLI) window.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) Open a command-line interface (CLI) window.​
 
-nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**b**) # Type or copy/paste: sudo nano /etc/rc.local #Tap the Enter/Return key. This command will open a GNU text editor on the RPi desktop.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**b**) # Type or copy/paste: sudo nano /etc/rc.local #Tap the Enter/Return key. This command will open a GNU text editor on the RPi desktop.​
 
-nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**c**) # Arrow down to between the “exit 0” and the “fi”, Type or copy/paste the following script within the GNU text editing field, between the “exit 0” and the “fi”:​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**c**) # Arrow down to between the “exit 0” and the “fi”, Type or copy/paste the following script within the GNU text editing field, between the “exit 0” and the “fi”:​
 
-cd ~pi/nodejs-poolController​
-npm start&​
-cd ~pi/nodejs-poolController-dashPanel​
-npm start&​
+**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cd ~pi/nodejs-poolController​**
+
+**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;npm start&​**
+
+**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cd ~pi/nodejs-poolController-dashPanel​**
+
+**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;npm start&​**
 ​
-> **Note**: When steps (1) through (3) above have been completed, the CLI window should resemble the screen capture below.​
-2020-09-08_19-05-19.jpg
+
+>**Note**: When steps (1) through (3) above have been completed, the CLI window should resemble the screen capture below.​
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93687078-bd273a80-fa6f-11ea-9f55-726dc792cbe6.jpg" width="550" height="500">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**d**) Then tap CNTL X to exit.​
 
