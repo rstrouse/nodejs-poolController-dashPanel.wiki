@@ -245,8 +245,9 @@ Tap the Enter/Return key. This command will change the directory to the nodejs-p
 
 > **Note**: The user will not be required to perform the start& procedures noted in step E. (2) and step E. (5) above, each time the Raspberry Pi is re-started or re-booted, once the “start script is created and saved. The steps to create and save the start-up script are outlined in step G. below.​
 
-> Note: When steps (4) through (6) above have been completed, the CLI window should resemble the screen capture below.​
-2020-09-08_18-02-54.jpg
+> Note: When steps (d) through (f) above have been completed, the CLI window should resemble the screen capture below.​
+
+<img src="https://user-images.githubusercontent.com/52094163/93685657-bf849700-fa65-11ea-99e8-ce471886fdc2.jpg" width="620" height="300">
 
 **6**. Test the nodejs-poolController-dashPanel Client (Pool Control Dashboard)​
 ​
@@ -256,9 +257,10 @@ Open a “Chromium” browser window (the chromium browser icon is located on th
 
 **CONGRATULATIONS!!…** Assuming all of the instructions in the section above were followed correctly and there are no issues with the physical RS485 connection between the RPi and the IntelliCenter or *Touch RS485 (Serial COM Port), then you should see something that appears similar to the screen capture below, in the Chromium browser on your RPi.​
 
-2020-09-08_18-27-45.jpg
 
-Note: However, if you see the Pool Control Dashboard but it says "UNKNOWN MODEL” where it should say IntelliCenter i****, then one of the two steps outlined in 7. G below, should be performed.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93685705-1db17a00-fa66-11ea-80c0-7e49d3c436fc.jpg" width="500" height="450">
+
+> Note: However, if you see the Pool Control Dashboard but it says "UNKNOWN MODEL” where it should say IntelliCenter i****, then one of the two steps outlined in 7. G below, should be performed.​
 
 **7**. Configure poolController Settings > Connections​
 
@@ -274,9 +276,10 @@ nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) Configure for SSDP in the config.json file�
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**2**) Double click on the "nodejs-poolController-next" folder.​
 
-2020-09-13_13-44-21.jpg
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93685900-80efdc00-fa67-11ea-9c9d-e8e772ee95e5.jpg" width="450" height="300">
 
-2020-09-13_13-53-44.jpg
+<img src="https://user-images.githubusercontent.com/52094163/93685973-01164180-fa68-11ea-9bd2-c9e28aeffd54.jpg" width="450" height="300">
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**3**) Double click on the "config.json" file.​
 
@@ -284,7 +287,7 @@ nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) Configure for SSDP in the config.json file�
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**5**) Replace the word "false" with the word "true". DO NOT PRESS ENTER AND DO NOT ADD ANY EXTRA CHARACTERS HERE.​
 
-2020-09-13_13-58-38.jpg
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93686046-7b46c600-fa68-11ea-8a44-46b025d52031.jpg" width="450" height="300">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**6**) In the file manager menu bar, click file > save.​
 
@@ -298,7 +301,8 @@ nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**a**) Configure for SSDP in the config.json file�
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**11**) Click on the "Find Server" button. The "Find Pool Controller" pop-up window should appear indicating that the nodejs-poolController server(s) found.
 
-2020-09-13_14-18-35.jpg
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93686104-eabcb580-fa68-11ea-8eed-9adba39ff377.jpg" width="450" height="300">
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**12**) "X" out of that window. Click somewhere on the Pool Control Dashboard which will cause the Settings box to disappear.​
 
@@ -310,7 +314,8 @@ nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**b**) Change the IP address within the Pool Contr
 
 In the browser/dashPanel on the RPi, navigate to the Settings > Connections window and change the IP address in the window and click apply. DO NOT change the port setting of (4200) however.​
 
-2020-09-06_18-41-41.jpg
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93686289-20ae6980-fa6a-11ea-885b-17e3257bd2f7.jpg" width="500" height="225">
 
 **8**. Create and Save the Start-up Script​
 
