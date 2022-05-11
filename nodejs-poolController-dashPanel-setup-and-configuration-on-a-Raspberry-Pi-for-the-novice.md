@@ -183,7 +183,7 @@ In the steps found in this section and subsequent steps, you will utilize the co
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/52094163/93143680-3ce28d00-f69d-11ea-8bfc-97889e879d9e.jpg" width="530" height="310">
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**e**) # At the next command prompt, type or copy/paste: bash <(curl -sLhttps://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered #Tap the Enter/Return key.​
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(**e**) # At the next command prompt, type or copy/paste: bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered) #Tap the Enter/Return key.​
 
 > **NOTE**: Answer yes ( y ) – Enter/Return key), to all of the questions.​
 
