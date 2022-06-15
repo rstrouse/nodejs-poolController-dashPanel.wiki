@@ -2,7 +2,7 @@
 Message Manager was developed as a tool to help decode equipment communicating on the RS485 bus.  It inspects the messages in real time coming from the RS485 connection in njsPC.  All messages that are being sent or received on the bus will be displayed by Message Manager.
 
 # Starting Message Manager
-Message Manager is installed by default with the dashPanel distribution and can be accessed by opening a browser and navigating to `http://<ip of dashPanel>:5150/messsageManager.html`.  The url is case sensitive so use the casing shown above.
+Message Manager is installed by default with the dashPanel distribution and can be accessed by opening a browser and navigating to `http://<ip of dashPanel>:5150/messageManager.html`.  The url is case sensitive so use the casing shown above.
 
 When the Message Manager is first opened it will show you a display for viewing and sending messages on the RS485 bus.
 
