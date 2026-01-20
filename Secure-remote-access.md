@@ -1,8 +1,8 @@
 # Reverse Proxy
-The use of security keys with [WebAuthn](https://en.wikipedia.org/wiki/WebAuthn) necessitates using the HTTPS protocol.  Using a reverse proxy in a Docker container can automate the process for retrieving these certificates.
+[WebAuthn](https://en.wikipedia.org/wiki/WebAuthn) enables strong authentication and is designed to enable passwordless login through hardware keys, biometrics (fingerprint/face), or mobile authenticators.  The use of WebAuthn necessitates using the HTTPS protocol and a Docker container can automate the process for retrieving these certificates.  With a reverse proxy included you can remotely access your dashboard in a secure manner over the internet.
 
 ## Generating a Certificate
-Let's Encrypt provides free SSL certificates that requires a domain name which can be obtained from [Duck DNS](https://www.duckdns.org/) after signup.  WebAuthn enables strong authentication and is designed to enable passwordless login through hardware keys, biometrics (fingerprint/face), or mobile authenticators.  With these in place you can remotely access your dashboard in a secure manner over the internet.
+Let's Encrypt provides free SSL certificates that requires a domain name which can be obtained from [Duck DNS](https://www.duckdns.org/) after signup.
 
 You will need to modify the docker compose file [previously shown](https://github.com/rstrouse/nodejs-poolController-dashPanel#quick-start-docker-compose) and confirmed running under http://localhost:5150.  Add the following additional services (retaining njspc & njspc-dash) and new volume (to existing volumes). Replace values for `DUCKDNS_DOMAIN` & `DUCKDNS_TOKEN` with the appropriate details from your Duck DNS account.
 
